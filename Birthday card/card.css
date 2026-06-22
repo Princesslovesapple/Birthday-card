@@ -1,0 +1,502 @@
+body{
+
+margin:0;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background-image: url("cutepink.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+font-family:cursive;
+
+overflow:hidden;
+
+}
+
+
+.card{
+
+background:white;
+
+width:350px;
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+
+
+.cartoon{
+
+width:120px;
+
+}
+
+
+
+h1{
+
+color:#ff4d6d;
+
+}
+
+
+
+button{
+
+border:none;
+
+background:#ff4d6d;
+
+color:white;
+
+padding:12px 25px;
+
+border-radius:25px;
+
+margin:10px;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+
+.hidden{
+
+display:none;
+
+}
+
+
+
+.envelope{
+
+font-size:100px;
+
+animation:float 2s infinite;
+
+}
+
+
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+
+
+
+.background-hearts{
+
+position:absolute;
+
+font-size:30px;
+
+animation:heartMove 8s infinite;
+
+}
+
+
+
+@keyframes heartMove{
+
+from{
+
+transform:translateY(100vh);
+
+}
+
+to{
+
+transform:translateY(-100vh);
+
+}
+
+}
+
+
+
+
+/* confetti */
+
+.confetti{
+
+position:absolute;
+
+width:10px;
+
+height:10px;
+
+top:0;
+
+animation:fall 3s linear;
+
+}
+
+
+
+@keyframes fall{
+
+to{
+
+transform:translateY(100vh) rotate(360deg);
+
+}
+
+}
+
+/* Envelope */
+/* --- SIMPLE ENVELOPE SETUP --- */
+.envelope-container {
+    margin: 20px auto;
+    width: 120px;
+    height: 110px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.envelope-container:hover {
+    transform: scale(1.1); /* Adds a cute little pop effect when hovered */
+}
+
+.envelope-wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+.envelope-body {
+    font-size: 100px;
+    line-height: 110px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+#letter{
+
+animation:slideUp 1s ease;
+
+}
+
+
+
+@keyframes slideUp{
+
+from{
+
+transform:translateY(40px);
+
+opacity:0;
+
+}
+
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+
+
+/* crying image */
+
+
+.crying{
+
+width:150px;
+
+}
+
+
+
+/* floating hearts */
+
+
+.heart-bg{
+
+position:absolute;
+
+font-size:25px;
+
+animation:heartFloat 5s infinite;
+
+}
+
+
+
+@keyframes heartFloat{
+
+from{
+
+transform:translateY(300px);
+
+opacity:0;
+
+}
+
+
+to{
+
+transform:translateY(-300px);
+
+opacity:1;
+
+}
+
+}
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.subtext {
+    font-size: 13px;
+    color: #777;
+    margin-top: -5px;
+    margin-bottom: 20px;
+}
+
+/* --- CAKE VISUALS --- */
+.cake-container {
+    position: relative;
+    width: 200px;
+    height: 150px;
+    margin: 30px auto;
+}
+
+.cake {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.top-layer, .bottom-layer {
+    background: #ffccd5;
+    border-radius: 10px 10px 0 0;
+    margin: 0 auto;
+    position: relative;
+    border-bottom: 6px solid #ff85a1; /* "Frosting" trim */
+}
+
+.bottom-layer {
+    width: 180px;
+    height: 60px;
+}
+
+.top-layer {
+    width: 120px;
+    height: 50px;
+    background: #fff0f3;
+    border-bottom: 6px solid #ffccd5;
+}
+
+.candle {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 35px;
+    background: #ff4d6d;
+    border-radius: 3px 3px 0 0;
+    z-index: 4;
+}
+
+.flame {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 18px;
+    background: #ffb703;
+    border-radius: 50% 50% 20% 20%;
+    box-shadow: 0 0 12px #ffb703;
+    animation: flicker 0.6s infinite alternate;
+}
+
+@keyframes flicker {
+    0% { transform: translateX(-50%) scale(1); }
+    100% { transform: translateX(-50%) scale(1.1) skewX(2deg); }
+}
+
+.subtext {
+    font-size: 13px;
+    color: #777;
+    margin-top: -5px;
+    margin-bottom: 20px;
+}
+
+/* --- CAKE VISUALS --- */
+.cake-container {
+    position: relative;
+    width: 200px;
+    height: 150px;
+    margin: 30px auto;
+}
+
+.cake {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.top-layer, .bottom-layer {
+    background: #ffccd5;
+    border-radius: 10px 10px 0 0;
+    margin: 0 auto;
+    position: relative;
+    border-bottom: 6px solid #ff85a1; /* "Frosting" trim */
+}
+
+.bottom-layer {
+    width: 180px;
+    height: 60px;
+}
+
+.top-layer {
+    width: 120px;
+    height: 50px;
+    background: #fff0f3;
+    border-bottom: 6px solid #ffccd5;
+}
+
+.candle {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 35px;
+    background: #ff4d6d;
+    border-radius: 3px 3px 0 0;
+    z-index: 4;
+}
+
+.flame {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 18px;
+    background: #ffb703;
+    border-radius: 50% 50% 20% 20%;
+    box-shadow: 0 0 12px #ffb703;
+    animation: flicker 0.6s infinite alternate;
+}
+
+@keyframes flicker {
+    0% { transform: translateX(-50%) scale(1); }
+    100% { transform: translateX(-50%) scale(1.1) skewX(2deg); }
+}
+
+/* --- GIFT GRID VISUALS --- */
+.gift-options {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.gift-item {
+    font-size: 35px;
+    cursor: pointer;
+    padding: 15px 10px;
+    background: #fff0f3;
+    border: 2px dashed #ff4d6d;
+    border-radius: 15px;
+    width: 80px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.gift-item span {
+    font-size: 13px;
+    color: #ff4d6d;
+    display: block;
+    margin-top: 5px;
+}
+
+.gift-item:hover {
+    transform: translateY(-5px);
+    background: #ffccd5;
+}
+
+.gift-display-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff0f3;
+    border-radius: 15px;
+    border-left: 5px solid #ff4d6d;
+    text-align: left;
+}
+
+/* --- FLOATING HEARTS ANIMATION SETUP --- */
+.floating-heart {
+    position: fixed;
+    bottom: -50px;       /* Starts just below the visible screen */
+    font-size: 35px;     /* Makes them nice and visible */
+    user-select: none;
+    pointer-events: none;
+    z-index: 9999;       /* Ensures they float on top of everything */
+    animation: floatUp 4s linear forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) translateX(0) scale(0.5);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;      /* Fades in quickly as it starts rising */
+    }
+    50% {
+        /* Creates a cute swaying motion halfway up */
+        transform: translateY(-50vh) translateX(30px) scale(1.2);
+    }
+    100% {
+        /* Drifts all the way off the top of the browser */
+        transform: translateY(-105vh) translateX(-30px) scale(1);
+        opacity: 0;
+    }
+}

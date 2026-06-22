@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Happy Birthday 🎂</title>
+    <link rel="stylesheet" href="card.css">
+</head>
+
+
+<body>
+
+<div class="background-hearts">
+    ❤️ 💗 💕 ❤️ 💖
+</div>
+
+
+<div class="page" id="page1">
+    <div class="card">
+        <img src="cutecat1.jpg" class="cartoon" alt="cute cat">
+        <h1>Hiiiiii Boluwatife 🖤</h1>
+        <p>(≧◡≦)</p>
+        <p>I made this just for you 🤭</p>
+        <button onclick="nextPage()">Next 💌</button>
+    </div>
+</div>
+
+
+<div class="page hidden" id="page2">
+    <div class="card">
+
+        <div id="envelopeSection">
+            <div class="heart-bg">❤️ ❤️ ❤️</div>
+            
+            <div class="envelope-container" onclick="openEnvelope()">
+                <div class="envelope-wrapper">
+                    <div class="envelope-body">💌</div>
+                </div>
+            </div>
+
+            <h2 id="openText">Do you want to open it? 👀</h2>
+
+            <div class="button-group">
+                <button onclick="openEnvelope()">Open it 💌</button>
+                <button class="btn-sub" onclick="noThanks()">No ty 😭</button>
+            </div>
+        </div>
+
+        <div id="letter" class="hidden">
+            <h2>Happy Birthday 🎂</h2>
+            <p>
+                Happy Birthday Boluwatife 🤍<br><br>
+                I hope your day wasn't so boring hehe.<br>
+                May this new year of your life bring you success, peace, and lots of reasons to laugh.<br>
+                Keep being the amazing person you are, and enjoy the rest of your special day
+            </p>
+            <button onclick="goToCake()">Blow your candle 🎂</button>
+        </div>
+
+        <div id="crying" class="hidden">
+            <img src="cryingcute.jpg" class="crying" alt="crying cartoon">
+            <h2>Awhhh... 🥺</h2>
+            <p>Let's try again?<br>PLEASEEE 😭</p>
+            <button onclick="tryAgain()">Again 💗</button>
+        </div>
+
+    </div>
+</div>
+             
+
+<div id="page3" class="page hidden">
+    <div class="card">
+        <h2>Blow out your candle! 🌬️</h2>
+        <p class="subtext">(Blow into your mic or click the button!)</p>
+        
+        <div class="cake-container">
+            <div class="cake">
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+                <div class="top-layer"></div>
+                <div class="bottom-layer"></div>
+            </div>
+        </div>
+
+        <button id="blowBtn" onclick="blowCandleManual()">Blow Candle 🎂</button>
+        <button id="nextToGiftsBtn" class="hidden" onclick="startHeartEnding()">Finish 💖</button>
+    </div>
+</div>
+
+
+<audio id="bgMusic" loop>
+    <source src="Winithepooh.mp3" type="audio/mpeg">
+</audio>
+
+
+<script src="card.js"></script> 
+</body>
+</html>
